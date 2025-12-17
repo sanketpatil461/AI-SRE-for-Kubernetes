@@ -1,3 +1,4 @@
+[GitHub](https://github.com/sanketpatil461/AI-SRE-for-Kubernetes/tree/main)
 # AI SRE for Kubernetes
 
 An intelligent automated troubleshooting system for Kubernetes using AI/LLM to diagnose and fix common pod issues.
